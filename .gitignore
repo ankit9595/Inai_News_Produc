@@ -1,0 +1,82 @@
+# ============================================
+# PRODUCTION-LEVEL GITIGNORE FOR INAI NEWS
+# ============================================
+
+# --- System Files ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# --- Python / Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+Backend/audio/static/
+Backend/audio/api/audio_cache/
+
+# --- Node.js / Frontend ---
+node_modules/
+Frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+dist/
+Frontend/dist/
+dist-ssr/
+build/
+Frontend/build/
+
+# --- Environment & Secrets (CRITICAL) ---
+.env
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# --- Project Specific Secrets ---
+# Firebase and Service Accounts
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!jsconfig.json
+!firebase.json
+!firestore.indexes.json
+!firestore.rules.json
+Backend/core/firebase_service_account.json
+Backend/utils/firebase-key.json
+
+# --- Logs & Temp ---
+*.log
+logs/
+tmp/
+temp/
+
+# --- IDE/Tools ---
+.agent/
+.docs/
+.gemini/
+.trae/

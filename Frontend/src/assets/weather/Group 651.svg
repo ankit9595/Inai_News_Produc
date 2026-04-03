@@ -1,0 +1,35 @@
+<svg width="127" height="117" viewBox="0 0 127 117" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.67" filter="url(#filter0_f_2021_531)">
+<path d="M56.2506 46.7655C52 50.6016 42.025 54.6694 45.8612 58.92C49.6973 63.1706 71.6237 75.3128 80.7533 70.6194C85.0039 66.7833 76.9451 54.4315 73.1089 50.1809C69.2728 45.9303 60.5012 42.9293 56.2506 46.7655Z" fill="url(#paint0_linear_2021_531)" fill-opacity="0.3"/>
+</g>
+<g filter="url(#filter1_ii_2021_531)">
+<path d="M55.3579 41.5898C49.3544 41.5901 44.4878 46.4574 44.4878 52.4609C44.488 58.4643 49.3546 63.3308 55.3579 63.3311H71.1753C75.3292 63.3308 78.6966 59.9635 78.6968 55.8096C78.6968 51.6555 75.3293 48.2873 71.1753 48.2871H70.7632C69.3037 48.2871 67.937 48.6835 66.7622 49.3711C65.2368 44.848 60.9629 41.5899 55.9253 41.5898H55.3579Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_f_2021_531" x="0" y="0" width="126.959" height="116.681" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="22.5" result="effect1_foregroundBlur_2021_531"/>
+</filter>
+<filter id="filter1_ii_2021_531" x="26.4878" y="26.5898" width="60.209" height="47.7412" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="8" dy="-15"/>
+<feGaussianBlur stdDeviation="15"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_2021_531"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-18" dy="11"/>
+<feGaussianBlur stdDeviation="15"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_2021_531" result="effect2_innerShadow_2021_531"/>
+</filter>
+<linearGradient id="paint0_linear_2021_531" x1="76.2391" y1="72.4989" x2="51.5491" y2="44.7903" gradientUnits="userSpaceOnUse">
+<stop stop-color="#254659"/>
+<stop offset="1" stop-color="#023553"/>
+</linearGradient>
+</defs>
+</svg>
